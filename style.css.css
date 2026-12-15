@@ -1,0 +1,82 @@
+/* General settings */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #333;
+}
+
+/* Main content */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 35px auto;
+    min-height: 400px;
+}
+
+/* Student image */
+.student-image {
+    width: 280px;
+    max-width: 90%;
+    height: auto;
+    border-radius: 12px;
+    margin: 20px auto;
+    display: block;
+}
+
+/* Registration form */
+.form-box {
+    max-width: 600px;
+    margin: 30px auto;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.form-box label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Navigation */
+.w3-bar .w3-button {
+    padding: 14px 20px;
+}
+
+/* Table */
+table {
+    width: 100%;
+}
+
+/* Footer */
+footer {
+    margin-top: 40px;
+}
+
+/* Responsive design */
+@media screen and (max-width: 600px) {
+
+    .container {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    .w3-bar .w3-button {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    .form-box {
+        width: 100%;
+    }
+}
